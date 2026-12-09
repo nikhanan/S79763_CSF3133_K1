@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+<!-- Side Navigation -->
+<nav class="sidenav">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+</nav>
+
+<div class="main-content">
+
+    <!-- Banner Section -->
+    <section id="about">
+
+        <div class="banner">
+
+            <img src="banner.jpg" alt="KampusFit Banner">
+
+            <div class="overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stay Active • Stay Healthy • Stay Strong</p>
+            </div>
+
+        </div>
+
+        <h2>About Us</h2>
+
+        <p>
+            KampusFit Club promotes a healthy and active lifestyle among
+            university students through fitness activities, sports events,
+            wellness workshops and healthy living campaigns.
+        </p>
+
+    </section>
+
+    <!-- Coach Section -->
+    <section id="coach">
+        <h2>Meet Our Coach</h2>
+        <div class="card">
+
+            <img src="coach.jpg" alt="Coach">
+            <h3>Ahmad Fitri</h3>
+            <p class="title">
+                Certified Fitness Coach
+            </p>
+
+            <p>
+                More than 10 years of coaching experience helping students
+                improve their strength, endurance and overall health.
+            </p>
+
+            <div class="social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+            <button class="contact-btn">
+                Contact
+            </button>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="join">
+
+        <h2>Join KampusFit Club</h2>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="bar"></div>
+        </div>
+
+        <p id="percentage">0% Completed</p>
+        <p id="message"></p>
+
+        <!-- Form on Image -->
+        <div class="form-container">
+
+            <img src="gym.jpg" alt="Gym Background">
+
+            <form id="signupForm">
+
+                <h3>Membership Registration</h3>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required>
+
+                <select id="activity" required>
+                    <option value="">
+                        Select Preferred Activity
+                    </option>
+
+                    <option>Fitness Training</option>
+                    <option>Yoga</option>
+                    <option>Running Club</option>
+                    <option>Badminton</option>
+                </select>
+
+                <button type="submit">
+                    Register Now
+                </button>
+            </form>
+        </div>
+    </section>
+</div>
+<script src="lab7_ExerB.js"></script>
+</body>
+</html>
